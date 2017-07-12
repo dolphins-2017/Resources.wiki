@@ -1,7 +1,9 @@
 Welcome to the Resources wiki!
+
+```subl -h```
 ***
 
-- [__Daily Problems__](https://github.com/dolphins-2017/Resources/blob/master/docs/daily-problems.md)
+- [__Hackerrank Problems__](https://github.com/dolphins-2017/Resources/blob/master/docs/daily-problems.md)
 - [__JavaScript Introduction__](https://github.com/dolphins-2017/Resources/blob/master/docs/javascript-crash-course.md)
 - [Python Data Structures](https://github.com/dolphins-2017/Resources/blob/master/docs/python-data-structures.md)
 - [OOP(Object Oriented Programming)](https://github.com/dolphins-2017/Resources/blob/master/docs/object-oriented-programming.md)
